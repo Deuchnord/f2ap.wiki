@@ -1,5 +1,5 @@
 The table below summarize the compatibility of f2ap with each platform.
-If you are aware of new information, feel free to update this page.
+If you are aware of new information (or about a platform I'm not aware of), feel free to update this page.
 
 ✅ = Full support
 ❌ = Not supported
