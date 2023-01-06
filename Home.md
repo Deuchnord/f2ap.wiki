@@ -1,1 +1,3 @@
-Welcome to the f2ap wiki!
+# f2ap wiki
+
+- [[Social platforms compatibility]]
