@@ -5,7 +5,7 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 ❌ = Not supported
 😵 = Unknown
 
-|  | [Mastodon](https://joinmastodon.org) | [Pleroma](https://pleroma.social) | [Friendica](https://friendi.ca/) | [Writefreely](https://writefreely.org/) | [Plume](https://joinplu.me/) | [Lemmy](https://join-lemmy.org/) | [Pixelfed](https://pixelfed.org/)
+|  | [Mastodon](https://joinmastodon.org) | [Pleroma](https://pleroma.social) | [Friendica](https://friendi.ca/) | [WriteFreely](https://writefreely.org/) | [Plume](https://joinplu.me/) | [Lemmy](https://join-lemmy.org/) | [Pixelfed](https://pixelfed.org/)
 | --- | --- | --- | --- | --- | --- | --- | ---
 | **The profile can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | 😵 | ❌
 | **The profile is displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | 😵 | ❌
