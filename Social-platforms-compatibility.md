@@ -11,7 +11,7 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 | **The profile can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
 | **The profile is displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
 | **An user on this platform can follow the profile** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [1] | ❌
-| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
+| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ [2] | ❌
 | **Pages can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌
 | **Pages are displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌
 | **Boosts are received and stored ([#5](https://github.com/Deuchnord/f2ap/issues/5))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
@@ -20,6 +20,7 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 
 **Notes:**
 - [1]: doesn't seem to be a _follow_ button yet
+- [2] Lemmy user doesn't seem to get notified
 
 ## Check procedure
 
