@@ -10,8 +10,8 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 | --- | --- | --- | --- | --- | --- | --- | ---
 | **The profile can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
 | **The profile is displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
-| **The profile can be followed** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [1] | ❌
-| **Can follow an account from this social platform** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [2] | ❌
+| **An user on this platform can follow the profile** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [1] | ❌
+| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [2] | ❌
 | **Pages can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌
 | **Pages are displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌
 | **Boosts are received and stored ([#5](https://github.com/Deuchnord/f2ap/issues/5))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
@@ -40,16 +40,16 @@ The test is successful if all the following points are validated:
 - Markdown is well formatted, no HTML tag displayed in the rendered profile
 - Emojis are correctly displayed
 
-### The profile can be followed
+### An user on this platform can follow the profile
 
 If the previous test failed, consider that this one fails too.
 
-Send a follow request from an account, **then refresh the page**.
+Send a follow request from an account on target platform, **then refresh the page**.
 
 - If the page displays a button to remove the follow request, then the test fails.
 - The test is successful if the profile displays an _unfollow_ button and your account is displayed in the followers list of the profile.
 
-### Can follow an account on this social platform
+### The f2ap profile can follow an user on this platform
 
 In the configuration file, add a valid account in the `followings` list of the actor, then start (or restart) the application.
 
