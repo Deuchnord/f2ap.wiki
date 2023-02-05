@@ -11,7 +11,7 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 | **The profile can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
 | **The profile is displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
 | **An user on this platform can follow the profile** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [1] | ❌
-| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [2] | ❌
+| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌
 | **Pages can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌
 | **Pages are displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌
 | **Boosts are received and stored ([#5](https://github.com/Deuchnord/f2ap/issues/5))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
@@ -19,8 +19,7 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 | **Replies are received and stored ([#1](https://github.com/Deuchnord/f2ap/issues/1))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
 
 **Notes:**
-- [1]: implemented in Lemmy, not released yet: https://github.com/LemmyNet/lemmy/pull/2577
-- [2]: implemented in Lemmy, not released yet: https://github.com/LemmyNet/lemmy/pull/2623
+- [1]: doesn't seem to be a _follow_ button yet
 
 ## Check procedure
 
