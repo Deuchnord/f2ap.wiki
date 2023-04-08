@@ -1,1 +1,3 @@
 - [[Social platforms compatibility]]
+- Installation docs:
+  - [[Web Server Configuration]]
