@@ -8,19 +8,20 @@ If you are aware of new information (or about a platform I'm not aware of), feel
 
 |  | [Mastodon](https://joinmastodon.org) | [Pleroma](https://pleroma.social) | [Friendica](https://friendi.ca/) | [WriteFreely](https://writefreely.org/) | [Plume](https://joinplu.me/) | [Lemmy](https://join-lemmy.org/) | [Pixelfed](https://pixelfed.org/) | [GoToSocial](https://gotosocial.org/)
 | --- | --- | --- | --- | --- | --- | --- | --- | ---
-| **The profile can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌ | ✅
-| **The profile is displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ❌ | ✅
-| **An user on this platform can follow the profile** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [1] | ❌ | ❌
-| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ [2] | ❌ | 😵
-| **Pages can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌ | ✅
-| **Pages are displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ❌ | ✅
+| **The profile can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ✅ | ✅
+| **The profile is displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ | ✅ | ✅
+| **An user on this platform can follow the profile** | ✅ | 😵 | 😵 | 😵 | 😵 | 🙅 [1] | ❌ [2] | ❌
+| **The f2ap profile can follow an user on this platform** | ✅ | 😵 | 😵 | 😵 | 😵 | ✅ [3] | ✅ | 😵
+| **Pages can be found through the search feature** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ✅ | ✅
+| **Pages are displayed correctly** | ✅ | 😵 | 😵 | 😵 | 😵 | ❌ | ✅ | ✅
 | **Boosts are received and stored ([#5](https://github.com/Deuchnord/f2ap/issues/5))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
 | **Favorites are received and stored ([#6](https://github.com/Deuchnord/f2ap/issues/6))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
 | **Replies are received and stored ([#1](https://github.com/Deuchnord/f2ap/issues/1))** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌
 
 **Notes:**
 - [1]: doesn't seem to be a _follow_ button yet
-- [2] Lemmy user doesn't seem to get notified
+- [2]: Pixelfed shows an _unfollow_ button, but doesn't seem to send a follow request, or the request is malformated
+- [3]: Lemmy user doesn't seem to get notified
 
 ## Check procedure
 
